@@ -1,0 +1,6 @@
+Name: Chen Sharma
+Title: Full Stack Developer
+Experience: 8 years
+Skills: React, Docker, MongoDB
+
+Summary: Full Stack Developer who has delivered projects using React and Docker.

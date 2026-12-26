@@ -1,0 +1,6 @@
+Name: Fatima Khan
+Title: Backend Developer
+Experience: 9 years
+Skills: Django, Java, AWS, Python, Docker, PostgreSQL, FastAPI, Redis
+
+Summary: Backend Developer who has delivered projects using Django and Java.

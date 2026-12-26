@@ -1,0 +1,6 @@
+Name: Fatima Brown
+Title: DevOps Engineer
+Experience: 5 years
+Skills: Terraform, CI/CD, Kubernetes, Docker, Python
+
+Summary: DevOps Engineer who has delivered projects using Terraform and CI/CD.

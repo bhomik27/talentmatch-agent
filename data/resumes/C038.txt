@@ -1,0 +1,6 @@
+Name: Meera Patel
+Title: Frontend Developer
+Experience: 5 years
+Skills: TypeScript, CSS, JavaScript, React, GraphQL
+
+Summary: Frontend Developer who has delivered projects using TypeScript and CSS.

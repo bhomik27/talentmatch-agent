@@ -1,0 +1,6 @@
+Name: John Khan
+Title: Full Stack Developer
+Experience: 2 years
+Skills: Node.js, GraphQL, Python, AWS, MongoDB
+
+Summary: Full Stack Developer who has delivered projects using Node.js and GraphQL.

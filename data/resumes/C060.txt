@@ -1,0 +1,6 @@
+Name: Liam Patel
+Title: Data Scientist
+Experience: 4 years
+Skills: Machine Learning, SQL, AWS, PyTorch, Pandas, Python
+
+Summary: Data Scientist who has delivered projects using Machine Learning and SQL.

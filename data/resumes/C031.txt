@@ -1,0 +1,6 @@
+Name: John Rao
+Title: Backend Developer
+Experience: 2 years
+Skills: Docker, Django, FastAPI, Python, Java, PostgreSQL, AWS
+
+Summary: Backend Developer who has delivered projects using Docker and Django.

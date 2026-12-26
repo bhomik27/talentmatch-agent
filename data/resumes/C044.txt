@@ -1,0 +1,6 @@
+Name: Rohan Sharma
+Title: Frontend Developer
+Experience: 0 years
+Skills: Redux, GraphQL, HTML, CSS, TypeScript
+
+Summary: Frontend Developer who has delivered projects using Redux and GraphQL.

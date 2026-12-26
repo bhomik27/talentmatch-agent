@@ -1,0 +1,6 @@
+Name: Diya Sharma
+Title: DevOps Engineer
+Experience: 6 years
+Skills: AWS, Docker, CI/CD
+
+Summary: DevOps Engineer who has delivered projects using AWS and Docker.

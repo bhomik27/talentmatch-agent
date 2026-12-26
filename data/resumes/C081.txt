@@ -1,0 +1,6 @@
+Name: Liam Wang
+Title: Data Scientist
+Experience: 5 years
+Skills: SQL, PyTorch, AWS, Pandas, Machine Learning
+
+Summary: Data Scientist who has delivered projects using SQL and PyTorch.

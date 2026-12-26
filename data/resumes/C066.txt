@@ -1,0 +1,6 @@
+Name: Jane Müller
+Title: Backend Developer
+Experience: 10 years
+Skills: Java, PostgreSQL, Python, Redis, FastAPI
+
+Summary: Backend Developer who has delivered projects using Java and PostgreSQL.

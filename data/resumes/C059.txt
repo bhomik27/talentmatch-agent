@@ -1,0 +1,6 @@
+Name: Aarav Patel
+Title: DevOps Engineer
+Experience: 2 years
+Skills: Terraform, CI/CD, Python, Kubernetes, Docker
+
+Summary: DevOps Engineer who has delivered projects using Terraform and CI/CD.

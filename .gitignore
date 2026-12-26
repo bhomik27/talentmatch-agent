@@ -1,0 +1,18 @@
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+.venv/
+# Generated files
+__pycache__/
+.pytest_cache/
+reports/
+index/
+data/embeddings.json
+data/test_embeddings.json
+# Local helpers
+backup/
+check_llm.py
+trace.py
+DEMO_*.md
+*.zip
+*.mp4

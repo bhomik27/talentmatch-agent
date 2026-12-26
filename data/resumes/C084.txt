@@ -1,0 +1,6 @@
+Name: Chen Rao
+Title: Frontend Developer
+Experience: 10 years
+Skills: CSS, GraphQL, Redux, JavaScript, TypeScript
+
+Summary: Frontend Developer who has delivered projects using CSS and GraphQL.

@@ -1,0 +1,6 @@
+Name: Meera Brown
+Title: Backend Developer
+Experience: 9 years
+Skills: FastAPI, PostgreSQL, AWS, Python
+
+Summary: Backend Developer who has delivered projects using FastAPI and PostgreSQL.

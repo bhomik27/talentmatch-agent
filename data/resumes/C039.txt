@@ -1,0 +1,6 @@
+Name: Chen Khan
+Title: Frontend Developer
+Experience: 8 years
+Skills: CSS, Redux, JavaScript, React, TypeScript
+
+Summary: Frontend Developer who has delivered projects using CSS and Redux.

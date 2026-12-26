@@ -1,0 +1,6 @@
+Name: Rohan Khan
+Title: DevOps Engineer
+Experience: 10 years
+Skills: Docker, Terraform, CI/CD, AWS, Kubernetes, Python
+
+Summary: DevOps Engineer who has delivered projects using Docker and Terraform.

@@ -1,0 +1,6 @@
+Name: Jane Patel
+Title: Data Scientist
+Experience: 0 years
+Skills: SQL, AWS, Pandas, PyTorch
+
+Summary: Data Scientist who has delivered projects using SQL and AWS.

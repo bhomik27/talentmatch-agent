@@ -1,0 +1,6 @@
+Name: Chen Smith
+Title: DevOps Engineer
+Experience: 6 years
+Skills: Terraform, AWS, Python, Kubernetes, Docker
+
+Summary: DevOps Engineer who has delivered projects using Terraform and AWS.

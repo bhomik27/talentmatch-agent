@@ -1,0 +1,6 @@
+Name: Sofia Wang
+Title: Data Scientist
+Experience: 0 years
+Skills: Python, AWS, PyTorch, SQL, Pandas
+
+Summary: Data Scientist who has delivered projects using Python and AWS.

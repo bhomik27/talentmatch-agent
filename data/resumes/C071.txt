@@ -1,0 +1,6 @@
+Name: John Sharma
+Title: Data Scientist
+Experience: 5 years
+Skills: AWS, Pandas, Python
+
+Summary: Data Scientist who has delivered projects using AWS and Pandas.

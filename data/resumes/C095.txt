@@ -1,0 +1,6 @@
+Name: Diya Smith
+Title: Frontend Developer
+Experience: 2 years
+Skills: CSS, TypeScript, Redux, React
+
+Summary: Frontend Developer who has delivered projects using CSS and TypeScript.

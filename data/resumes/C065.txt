@@ -1,0 +1,6 @@
+Name: Chen Patel
+Title: Frontend Developer
+Experience: 7 years
+Skills: HTML, Next.js, CSS, Redux, JavaScript
+
+Summary: Frontend Developer who has delivered projects using HTML and Next.js.

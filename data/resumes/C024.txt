@@ -1,0 +1,6 @@
+Name: Fatima Iyer
+Title: Full Stack Developer
+Experience: 0 years
+Skills: React, Docker, AWS, Python
+
+Summary: Full Stack Developer who has delivered projects using React and Docker.

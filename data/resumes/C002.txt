@@ -1,0 +1,6 @@
+Name: Rohan Smith
+Title: Full Stack Developer
+Experience: 4 years
+Skills: MongoDB, AWS, Docker, Python
+
+Summary: Full Stack Developer who has delivered projects using MongoDB and AWS.

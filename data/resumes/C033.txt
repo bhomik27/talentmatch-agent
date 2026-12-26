@@ -1,0 +1,6 @@
+Name: Meera Müller
+Title: Frontend Developer
+Experience: 2 years
+Skills: HTML, React, Next.js, GraphQL
+
+Summary: Frontend Developer who has delivered projects using HTML and React.

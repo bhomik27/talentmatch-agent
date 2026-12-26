@@ -1,0 +1,6 @@
+Name: Meera Rao
+Title: Backend Developer
+Experience: 3 years
+Skills: Python, Java, Redis, PostgreSQL
+
+Summary: Backend Developer who has delivered projects using Python and Java.

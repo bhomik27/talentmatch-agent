@@ -1,0 +1,6 @@
+Name: Chen Müller
+Title: DevOps Engineer
+Experience: 0 years
+Skills: AWS, Kubernetes, Python, CI/CD
+
+Summary: DevOps Engineer who has delivered projects using AWS and Kubernetes.

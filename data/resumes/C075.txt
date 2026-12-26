@@ -1,0 +1,6 @@
+Name: Meera Garcia
+Title: Frontend Developer
+Experience: 1 years
+Skills: React, TypeScript, HTML, CSS, Redux, Next.js, GraphQL
+
+Summary: Frontend Developer who has delivered projects using React and TypeScript.

@@ -1,0 +1,6 @@
+Name: Sofia Smith
+Title: Frontend Developer
+Experience: 8 years
+Skills: Redux, GraphQL, CSS, JavaScript, Next.js, React
+
+Summary: Frontend Developer who has delivered projects using Redux and GraphQL.

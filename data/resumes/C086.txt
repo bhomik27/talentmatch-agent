@@ -1,0 +1,6 @@
+Name: John Wang
+Title: Data Scientist
+Experience: 5 years
+Skills: Machine Learning, AWS, SQL, Python, Pandas
+
+Summary: Data Scientist who has delivered projects using Machine Learning and AWS.

@@ -1,0 +1,6 @@
+Name: Rohan Rao
+Title: Data Scientist
+Experience: 10 years
+Skills: PyTorch, AWS, Pandas, Machine Learning, Python
+
+Summary: Data Scientist who has delivered projects using PyTorch and AWS.

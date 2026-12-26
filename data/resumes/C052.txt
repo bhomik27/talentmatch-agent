@@ -1,0 +1,6 @@
+Name: Rohan Iyer
+Title: Frontend Developer
+Experience: 7 years
+Skills: HTML, JavaScript, CSS, GraphQL, TypeScript
+
+Summary: Frontend Developer who has delivered projects using HTML and JavaScript.

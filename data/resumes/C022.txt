@@ -1,0 +1,6 @@
+Name: Aarav Smith
+Title: Data Scientist
+Experience: 6 years
+Skills: SQL, PyTorch, Python, Pandas, AWS, Machine Learning
+
+Summary: Data Scientist who has delivered projects using SQL and PyTorch.

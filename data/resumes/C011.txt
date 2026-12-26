@@ -1,0 +1,6 @@
+Name: Sofia Garcia
+Title: Data Scientist
+Experience: 8 years
+Skills: Machine Learning, Pandas, PyTorch, Python
+
+Summary: Data Scientist who has delivered projects using Machine Learning and Pandas.

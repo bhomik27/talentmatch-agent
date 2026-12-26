@@ -1,0 +1,6 @@
+Name: Meera Sharma
+Title: Full Stack Developer
+Experience: 1 years
+Skills: React, AWS, Python, GraphQL, TypeScript, MongoDB, Node.js
+
+Summary: Full Stack Developer who has delivered projects using React and AWS.

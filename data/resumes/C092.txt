@@ -1,0 +1,6 @@
+Name: Jane Garcia
+Title: Data Scientist
+Experience: 1 years
+Skills: Python, Pandas, AWS, PyTorch, Machine Learning, SQL
+
+Summary: Data Scientist who has delivered projects using Python and Pandas.

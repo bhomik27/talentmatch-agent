@@ -1,0 +1,6 @@
+Name: Rohan Müller
+Title: DevOps Engineer
+Experience: 1 years
+Skills: AWS, CI/CD, Python, Terraform
+
+Summary: DevOps Engineer who has delivered projects using AWS and CI/CD.

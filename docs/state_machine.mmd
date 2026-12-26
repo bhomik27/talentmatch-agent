@@ -1,0 +1,53 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	parse_jd(parse_jd)
+	extract_requirements(extract_requirements)
+	search_resumes(search_resumes)
+	rank_candidates(rank_candidates)
+	generate_report(generate_report)
+	human_feedback(human_feedback)
+	understand(understand)
+	refine(refine)
+	compare(compare)
+	explain(explain)
+	interview_questions(interview_questions)
+	clarify(clarify)
+	deep_analysis(deep_analysis)
+	recommend(recommend)
+	match_report(match_report)
+	file_assistant(file_assistant)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> parse_jd;
+	clarify --> human_feedback;
+	compare --> human_feedback;
+	deep_analysis --> recommend;
+	explain --> human_feedback;
+	extract_requirements --> search_resumes;
+	file_assistant --> human_feedback;
+	generate_report --> human_feedback;
+	human_feedback --> understand;
+	interview_questions --> human_feedback;
+	match_report --> human_feedback;
+	parse_jd --> extract_requirements;
+	rank_candidates --> generate_report;
+	recommend --> human_feedback;
+	refine -.-> clarify;
+	refine -.-> search_resumes;
+	search_resumes --> rank_candidates;
+	understand -. &nbsp;done&nbsp; .-> __end__;
+	understand -. &nbsp;unknown&nbsp; .-> clarify;
+	understand -.-> compare;
+	understand -. &nbsp;screen&nbsp; .-> deep_analysis;
+	understand -. &nbsp;why&nbsp; .-> explain;
+	understand -. &nbsp;files&nbsp; .-> file_assistant;
+	understand -. &nbsp;questions&nbsp; .-> interview_questions;
+	understand -. &nbsp;report&nbsp; .-> match_report;
+	understand -.-> refine;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

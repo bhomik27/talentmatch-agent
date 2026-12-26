@@ -1,0 +1,6 @@
+Name: Aarav Brown
+Title: Data Scientist
+Experience: 0 years
+Skills: AWS, PyTorch, Pandas, SQL
+
+Summary: Data Scientist who has delivered projects using AWS and PyTorch.

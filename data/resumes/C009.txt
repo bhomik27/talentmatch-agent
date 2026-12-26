@@ -1,0 +1,6 @@
+Name: Jane Khan
+Title: Frontend Developer
+Experience: 1 years
+Skills: HTML, JavaScript, React, Next.js, Redux
+
+Summary: Frontend Developer who has delivered projects using HTML and JavaScript.

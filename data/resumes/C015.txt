@@ -1,0 +1,6 @@
+Name: Sofia Patel
+Title: Frontend Developer
+Experience: 9 years
+Skills: CSS, TypeScript, Redux, GraphQL, JavaScript, Next.js, React
+
+Summary: Frontend Developer who has delivered projects using CSS and TypeScript.

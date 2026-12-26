@@ -1,0 +1,6 @@
+Name: Chen Iyer
+Title: Data Scientist
+Experience: 1 years
+Skills: Machine Learning, SQL, Python, Pandas, AWS, PyTorch
+
+Summary: Data Scientist who has delivered projects using Machine Learning and SQL.

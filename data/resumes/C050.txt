@@ -1,0 +1,6 @@
+Name: Diya Wang
+Title: Data Scientist
+Experience: 10 years
+Skills: PyTorch, Machine Learning, SQL, Python, AWS
+
+Summary: Data Scientist who has delivered projects using PyTorch and Machine Learning.

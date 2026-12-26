@@ -1,0 +1,6 @@
+Name: Aarav Wang
+Title: Data Scientist
+Experience: 4 years
+Skills: AWS, Machine Learning, SQL
+
+Summary: Data Scientist who has delivered projects using AWS and Machine Learning.

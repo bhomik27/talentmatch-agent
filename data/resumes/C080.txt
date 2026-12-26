@@ -1,0 +1,6 @@
+Name: Sofia Brown
+Title: Full Stack Developer
+Experience: 0 years
+Skills: MongoDB, Python, GraphQL, Docker, AWS, Node.js
+
+Summary: Full Stack Developer who has delivered projects using MongoDB and Python.

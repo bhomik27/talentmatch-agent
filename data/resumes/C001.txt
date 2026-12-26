@@ -1,0 +1,6 @@
+Name: Rohan Patel
+Title: Backend Developer
+Experience: 2 years
+Skills: AWS, Django, Redis, PostgreSQL, Docker, FastAPI, Java
+
+Summary: Backend Developer who has delivered projects using AWS and Django.

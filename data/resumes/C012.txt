@@ -1,0 +1,6 @@
+Name: Jane Sharma
+Title: Backend Developer
+Experience: 3 years
+Skills: Docker, PostgreSQL, AWS, FastAPI, Java, Redis, Django, Python
+
+Summary: Backend Developer who has delivered projects using Docker and PostgreSQL.

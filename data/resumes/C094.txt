@@ -1,0 +1,6 @@
+Name: Aarav Rao
+Title: Backend Developer
+Experience: 9 years
+Skills: Java, PostgreSQL, Redis, FastAPI, AWS, Django, Python
+
+Summary: Backend Developer who has delivered projects using Java and PostgreSQL.

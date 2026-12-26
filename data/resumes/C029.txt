@@ -1,0 +1,6 @@
+Name: Chen Brown
+Title: Data Scientist
+Experience: 6 years
+Skills: Machine Learning, SQL, AWS, Python, Pandas
+
+Summary: Data Scientist who has delivered projects using Machine Learning and SQL.

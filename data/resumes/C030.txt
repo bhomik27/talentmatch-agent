@@ -1,0 +1,6 @@
+Name: Diya Garcia
+Title: Backend Developer
+Experience: 8 years
+Skills: Docker, PostgreSQL, FastAPI, Python, Redis, Django, Java, AWS
+
+Summary: Backend Developer who has delivered projects using Docker and PostgreSQL.

@@ -1,0 +1,6 @@
+Name: Fatima Garcia
+Title: Backend Developer
+Experience: 4 years
+Skills: Docker, Java, FastAPI, Django, Python, PostgreSQL
+
+Summary: Backend Developer who has delivered projects using Docker and Java.

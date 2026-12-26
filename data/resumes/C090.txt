@@ -1,0 +1,6 @@
+Name: Liam Müller
+Title: Data Scientist
+Experience: 7 years
+Skills: Python, Pandas, Machine Learning
+
+Summary: Data Scientist who has delivered projects using Python and Pandas.

@@ -1,0 +1,6 @@
+Name: Fatima Patel
+Title: Frontend Developer
+Experience: 1 years
+Skills: Next.js, Redux, TypeScript
+
+Summary: Frontend Developer who has delivered projects using Next.js and Redux.

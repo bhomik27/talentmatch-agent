@@ -1,0 +1,6 @@
+Name: Meera Wang
+Title: Frontend Developer
+Experience: 3 years
+Skills: TypeScript, JavaScript, Next.js, CSS, GraphQL, HTML, Redux, React
+
+Summary: Frontend Developer who has delivered projects using TypeScript and JavaScript.

@@ -1,0 +1,6 @@
+Name: Aarav Khan
+Title: Full Stack Developer
+Experience: 7 years
+Skills: Python, AWS, TypeScript, React, GraphQL, Docker, Node.js
+
+Summary: Full Stack Developer who has delivered projects using Python and AWS.

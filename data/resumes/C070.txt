@@ -1,0 +1,6 @@
+Name: Aarav Sharma
+Title: Data Scientist
+Experience: 1 years
+Skills: Machine Learning, PyTorch, AWS, SQL, Pandas
+
+Summary: Data Scientist who has delivered projects using Machine Learning and PyTorch.

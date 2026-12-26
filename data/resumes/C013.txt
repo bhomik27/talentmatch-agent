@@ -1,0 +1,6 @@
+Name: Meera Khan
+Title: Backend Developer
+Experience: 8 years
+Skills: AWS, Python, Docker
+
+Summary: Backend Developer who has delivered projects using AWS and Python.

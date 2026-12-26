@@ -1,0 +1,6 @@
+Name: John Brown
+Title: DevOps Engineer
+Experience: 10 years
+Skills: Python, AWS, Kubernetes, Terraform, Docker
+
+Summary: DevOps Engineer who has delivered projects using Python and AWS.

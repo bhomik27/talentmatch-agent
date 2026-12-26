@@ -1,0 +1,6 @@
+Name: Diya Patel
+Title: Full Stack Developer
+Experience: 3 years
+Skills: Docker, MongoDB, AWS, GraphQL, Python, React
+
+Summary: Full Stack Developer who has delivered projects using Docker and MongoDB.

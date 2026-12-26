@@ -1,0 +1,6 @@
+Name: John Smith
+Title: Full Stack Developer
+Experience: 1 years
+Skills: TypeScript, MongoDB, React, GraphQL, Node.js, Docker
+
+Summary: Full Stack Developer who has delivered projects using TypeScript and MongoDB.

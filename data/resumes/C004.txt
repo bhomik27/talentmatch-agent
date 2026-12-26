@@ -1,0 +1,6 @@
+Name: John Müller
+Title: Frontend Developer
+Experience: 10 years
+Skills: TypeScript, Redux, JavaScript
+
+Summary: Frontend Developer who has delivered projects using TypeScript and Redux.

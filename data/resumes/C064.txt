@@ -1,0 +1,6 @@
+Name: Liam Brown
+Title: Data Scientist
+Experience: 7 years
+Skills: Python, SQL, PyTorch, Pandas, AWS, Machine Learning
+
+Summary: Data Scientist who has delivered projects using Python and SQL.

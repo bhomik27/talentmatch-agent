@@ -1,0 +1,6 @@
+Name: Sofia Sharma
+Title: Full Stack Developer
+Experience: 0 years
+Skills: MongoDB, Node.js, TypeScript, Python, React, AWS, Docker, GraphQL
+
+Summary: Full Stack Developer who has delivered projects using MongoDB and Node.js.

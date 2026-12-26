@@ -1,0 +1,6 @@
+Name: Chen Garcia
+Title: DevOps Engineer
+Experience: 1 years
+Skills: Python, Docker, Terraform
+
+Summary: DevOps Engineer who has delivered projects using Python and Docker.

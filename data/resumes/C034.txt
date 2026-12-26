@@ -1,0 +1,6 @@
+Name: Liam Garcia
+Title: Full Stack Developer
+Experience: 8 years
+Skills: MongoDB, AWS, TypeScript, Node.js, Python
+
+Summary: Full Stack Developer who has delivered projects using MongoDB and AWS.

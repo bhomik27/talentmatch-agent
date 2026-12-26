@@ -1,0 +1,6 @@
+Name: Sofia Khan
+Title: Full Stack Developer
+Experience: 8 years
+Skills: AWS, Node.js, TypeScript, React
+
+Summary: Full Stack Developer who has delivered projects using AWS and Node.js.

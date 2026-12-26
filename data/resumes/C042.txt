@@ -1,0 +1,6 @@
+Name: Aarav Garcia
+Title: Data Scientist
+Experience: 3 years
+Skills: SQL, PyTorch, Machine Learning, AWS
+
+Summary: Data Scientist who has delivered projects using SQL and PyTorch.

@@ -1,0 +1,6 @@
+Name: Jane Wang
+Title: Backend Developer
+Experience: 9 years
+Skills: FastAPI, Python, Java, Django, Redis
+
+Summary: Backend Developer who has delivered projects using FastAPI and Python.

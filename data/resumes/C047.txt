@@ -1,0 +1,6 @@
+Name: Liam Smith
+Title: DevOps Engineer
+Experience: 8 years
+Skills: Kubernetes, AWS, Terraform, CI/CD
+
+Summary: DevOps Engineer who has delivered projects using Kubernetes and AWS.

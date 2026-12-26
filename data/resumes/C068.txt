@@ -1,0 +1,6 @@
+Name: Rohan Garcia
+Title: DevOps Engineer
+Experience: 7 years
+Skills: AWS, Terraform, Docker
+
+Summary: DevOps Engineer who has delivered projects using AWS and Terraform.

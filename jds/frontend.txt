@@ -1,0 +1,9 @@
+Frontend Developer
+
+Requirements:
+- 3+ years of experience
+- React and TypeScript
+
+Nice to have:
+- GraphQL
+- Next.js

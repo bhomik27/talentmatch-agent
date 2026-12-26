@@ -1,0 +1,6 @@
+Name: John Garcia
+Title: Backend Developer
+Experience: 10 years
+Skills: PostgreSQL, Redis, Python, Docker, Django
+
+Summary: Backend Developer who has delivered projects using PostgreSQL and Redis.

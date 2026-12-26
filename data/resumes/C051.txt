@@ -1,0 +1,6 @@
+Name: Fatima Müller
+Title: Data Scientist
+Experience: 8 years
+Skills: Pandas, AWS, Machine Learning, SQL
+
+Summary: Data Scientist who has delivered projects using Pandas and AWS.

@@ -1,0 +1,6 @@
+Name: Diya Rao
+Title: Data Scientist
+Experience: 6 years
+Skills: AWS, Pandas, SQL, Machine Learning, PyTorch, Python
+
+Summary: Data Scientist who has delivered projects using AWS and Pandas.

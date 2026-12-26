@@ -1,0 +1,6 @@
+Name: Liam Iyer
+Title: Data Scientist
+Experience: 6 years
+Skills: AWS, Machine Learning, PyTorch, Pandas, Python
+
+Summary: Data Scientist who has delivered projects using AWS and Machine Learning.

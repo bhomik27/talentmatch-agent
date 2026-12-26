@@ -1,0 +1,6 @@
+Name: Liam Khan
+Title: Data Scientist
+Experience: 8 years
+Skills: PyTorch, AWS, Pandas
+
+Summary: Data Scientist who has delivered projects using PyTorch and AWS.

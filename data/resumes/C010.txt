@@ -1,0 +1,6 @@
+Name: Sofia Rao
+Title: Data Scientist
+Experience: 10 years
+Skills: Pandas, SQL, AWS
+
+Summary: Data Scientist who has delivered projects using Pandas and SQL.

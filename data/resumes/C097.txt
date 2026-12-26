@@ -1,0 +1,6 @@
+Name: Fatima Wang
+Title: DevOps Engineer
+Experience: 1 years
+Skills: Kubernetes, AWS, Docker, Terraform, Python, CI/CD
+
+Summary: DevOps Engineer who has delivered projects using Kubernetes and AWS.

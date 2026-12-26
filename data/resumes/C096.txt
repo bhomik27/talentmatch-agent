@@ -1,0 +1,6 @@
+Name: Diya Khan
+Title: Backend Developer
+Experience: 7 years
+Skills: Django, Redis, Python, PostgreSQL
+
+Summary: Backend Developer who has delivered projects using Django and Redis.

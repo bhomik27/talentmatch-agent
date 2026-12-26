@@ -1,0 +1,6 @@
+Name: Jane Iyer
+Title: Frontend Developer
+Experience: 1 years
+Skills: CSS, GraphQL, HTML
+
+Summary: Frontend Developer who has delivered projects using CSS and GraphQL.

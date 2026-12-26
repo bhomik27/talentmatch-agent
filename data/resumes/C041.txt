@@ -1,0 +1,6 @@
+Name: Diya Iyer
+Title: Backend Developer
+Experience: 0 years
+Skills: AWS, Java, PostgreSQL, Django, FastAPI, Python, Redis, Docker
+
+Summary: Backend Developer who has delivered projects using AWS and Java.

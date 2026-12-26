@@ -1,0 +1,6 @@
+Name: Liam Rao
+Title: Backend Developer
+Experience: 10 years
+Skills: Redis, Python, Docker, Django, Java, AWS, PostgreSQL, FastAPI
+
+Summary: Backend Developer who has delivered projects using Redis and Python.

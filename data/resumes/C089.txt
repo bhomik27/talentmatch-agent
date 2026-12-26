@@ -1,0 +1,6 @@
+Name: Jane Smith
+Title: Backend Developer
+Experience: 10 years
+Skills: Python, Redis, Docker, FastAPI, Django
+
+Summary: Backend Developer who has delivered projects using Python and Redis.

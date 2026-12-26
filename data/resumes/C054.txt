@@ -1,0 +1,6 @@
+Name: Meera Smith
+Title: DevOps Engineer
+Experience: 2 years
+Skills: AWS, Docker, Kubernetes, Python, Terraform
+
+Summary: DevOps Engineer who has delivered projects using AWS and Docker.

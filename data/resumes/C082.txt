@@ -1,0 +1,6 @@
+Name: Aarav Müller
+Title: Full Stack Developer
+Experience: 6 years
+Skills: Docker, GraphQL, React, Python, Node.js, AWS, TypeScript
+
+Summary: Full Stack Developer who has delivered projects using Docker and GraphQL.

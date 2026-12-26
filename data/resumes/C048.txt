@@ -1,0 +1,6 @@
+Name: Liam Sharma
+Title: DevOps Engineer
+Experience: 5 years
+Skills: Kubernetes, Terraform, AWS, Python
+
+Summary: DevOps Engineer who has delivered projects using Kubernetes and Terraform.

@@ -1,0 +1,6 @@
+Name: Diya Brown
+Title: Backend Developer
+Experience: 0 years
+Skills: Redis, Django, Python, PostgreSQL, AWS
+
+Summary: Backend Developer who has delivered projects using Redis and Django.

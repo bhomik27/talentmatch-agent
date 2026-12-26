@@ -1,0 +1,6 @@
+Name: Fatima Rao
+Title: Data Scientist
+Experience: 8 years
+Skills: Python, AWS, SQL
+
+Summary: Data Scientist who has delivered projects using Python and AWS.

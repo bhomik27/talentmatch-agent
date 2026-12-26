@@ -1,0 +1,6 @@
+Name: Jane Rao
+Title: Frontend Developer
+Experience: 9 years
+Skills: TypeScript, HTML, GraphQL, React, Next.js
+
+Summary: Frontend Developer who has delivered projects using TypeScript and HTML.

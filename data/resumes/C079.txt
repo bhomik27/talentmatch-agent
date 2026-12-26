@@ -1,0 +1,6 @@
+Name: Chen Wang
+Title: Full Stack Developer
+Experience: 1 years
+Skills: GraphQL, MongoDB, Python, Docker, TypeScript, Node.js, React
+
+Summary: Full Stack Developer who has delivered projects using GraphQL and MongoDB.

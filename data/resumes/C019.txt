@@ -1,0 +1,6 @@
+Name: Sofia Iyer
+Title: Backend Developer
+Experience: 6 years
+Skills: PostgreSQL, Docker, Redis, Django
+
+Summary: Backend Developer who has delivered projects using PostgreSQL and Docker.

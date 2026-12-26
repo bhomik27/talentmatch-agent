@@ -1,0 +1,6 @@
+Name: Fatima Smith
+Title: DevOps Engineer
+Experience: 1 years
+Skills: CI/CD, Terraform, Kubernetes, AWS, Python, Docker
+
+Summary: DevOps Engineer who has delivered projects using CI/CD and Terraform.

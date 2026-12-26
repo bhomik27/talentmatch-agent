@@ -1,0 +1,6 @@
+Name: Diya Müller
+Title: Backend Developer
+Experience: 4 years
+Skills: PostgreSQL, Redis, FastAPI
+
+Summary: Backend Developer who has delivered projects using PostgreSQL and Redis.

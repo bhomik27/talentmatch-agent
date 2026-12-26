@@ -1,0 +1,6 @@
+Name: Aarav Iyer
+Title: DevOps Engineer
+Experience: 1 years
+Skills: CI/CD, Python, AWS, Kubernetes
+
+Summary: DevOps Engineer who has delivered projects using CI/CD and Python.

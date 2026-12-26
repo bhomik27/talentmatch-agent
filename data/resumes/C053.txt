@@ -1,0 +1,6 @@
+Name: John Patel
+Title: Data Scientist
+Experience: 4 years
+Skills: AWS, SQL, PyTorch, Machine Learning, Python, Pandas
+
+Summary: Data Scientist who has delivered projects using AWS and SQL.

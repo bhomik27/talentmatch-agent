@@ -1,0 +1,6 @@
+Name: Meera Iyer
+Title: Backend Developer
+Experience: 5 years
+Skills: PostgreSQL, Python, Java, AWS, Django, Docker, FastAPI
+
+Summary: Backend Developer who has delivered projects using PostgreSQL and Python.
